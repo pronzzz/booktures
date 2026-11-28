@@ -13,6 +13,7 @@ Booktures reads your PDF, EPUB or text file, keeps a *character bible* so faces 
 [![CI](https://github.com/pronzzz/booktures/actions/workflows/ci.yml/badge.svg)](https://github.com/pronzzz/booktures/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab)
 [![MIT](https://img.shields.io/badge/license-MIT-e5a55b)](LICENSE)
+[![Buy me a coffee](https://img.shields.io/badge/buy_me_a_coffee-e5a55b?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/navz.co)
 
 <img src="docs/screenshots/library.jpg" alt="The Booktures library: an upload panel with art-style choices and three illustrated books" />
 
@@ -220,3 +221,5 @@ The tests run every provider against a local mock server, and cover the PDF, EPU
 ## License
 
 [MIT](LICENSE) © Pranav Dwivedi
+
+If Booktures brought a book to life for you, you can [buy me a coffee](https://buymeacoffee.com/navz.co).

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { BookOpen, Library as LibraryIcon, Settings as SettingsIcon } from 'lucide-react'
+import { BookOpen, Coffee, Library as LibraryIcon, Settings as SettingsIcon } from 'lucide-react'
 import { api } from './api'
 import { go, useRoute } from './hooks'
 import { cx, ToastProvider } from './components/ui'
@@ -52,6 +52,16 @@ function Shell({ route, children, active }) {
                 {active.text} <span className="text-muted">+</span> {active.image}
               </a>
             )}
+            <a
+              href="https://buymeacoffee.com/navz.co"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ml-1 inline-flex size-9 items-center justify-center rounded-full text-paper-dim transition-colors hover:bg-ink-800 hover:text-ember"
+              aria-label="Buy me a coffee"
+              title="Buy me a coffee"
+            >
+              <Coffee className="size-4" />
+            </a>
           </nav>
         </div>
       </header>
