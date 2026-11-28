@@ -55,10 +55,10 @@ You need **Python 3.10 or newer**. The commands below use [uv](https://docs.astr
 
 ```bash
 # The app with the offline and cloud models (small download)
-uv tool install "booktures @ https://github.com/pronzzz/booktures/releases/download/v2.0.0/booktures-2.0.0-py3-none-any.whl"
+uv tool install "booktures @ https://github.com/pronzzz/booktures/releases/download/v2.0.1/booktures-2.0.1-py3-none-any.whl"
 
 # …or with the local SD-Turbo image model included (adds PyTorch, about 2 GB)
-uv tool install "booktures[local] @ https://github.com/pronzzz/booktures/releases/download/v2.0.0/booktures-2.0.0-py3-none-any.whl"
+uv tool install "booktures[local] @ https://github.com/pronzzz/booktures/releases/download/v2.0.1/booktures-2.0.1-py3-none-any.whl"
 
 booktures
 ```

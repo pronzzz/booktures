@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "booktures"
-version = "2.0.0"
+version = "2.0.1"
 description = "Turn any book into an illustrated visual novel, with the LLM and image model of your choice."
 readme = "README.md"
 license = "MIT"

@@ -4,7 +4,7 @@ services:
       context: .
       args:
         EXTRAS: "anthropic" # or "local" to bundle SD-Turbo (CPU only in Docker, slow)
-    image: booktures:2.0.0
+    image: booktures:2.0.1
     ports:
       - "8765:8765"
     volumes:

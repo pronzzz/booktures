@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 — 2026-11-28
+
+- Added a Buy Me a Coffee link to the app header and the README.
+
 ## 2.0.0 — 2026-10-30
 
 A full rewrite. The project is now **Booktures** (formerly "Lumina Reader"): one installable app you run with `booktures`, with no Redis, Celery or Docker required.

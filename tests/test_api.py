@@ -34,7 +34,7 @@ def upload(client, path=SAMPLE_PDF, **form):
 
 
 def test_health_and_catalog(client):
-    assert client.get("/api/health").json()["version"] == "2.0.0"
+    assert client.get("/api/health").json()["version"] == "2.0.1"
     cat = client.get("/api/providers").json()
     assert cat["active"] == {"text": "offline", "image": "sketchbook"}
     assert any(p["id"] == "diffusers" for p in cat["image"])
